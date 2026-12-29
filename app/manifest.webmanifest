@@ -1,0 +1,26 @@
+{
+  "name": "Nejeta Pharmacy Staff",
+  "short_name": "Nejeta Staff",
+  "description": "Staff app for Nejeta Pharmacy: till, stock, orders, money and reports",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f4ef",
+  "theme_color": "#0031CD",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "nejetapharmacy-staff"
+}
